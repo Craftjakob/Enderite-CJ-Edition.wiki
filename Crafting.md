@@ -6,7 +6,7 @@ Enderite Scrap:
 
 Enderite Ingot:
 
-![Enderite Ingot Crafting Recipe](https://user-images.githubusercontent.com/107345776/230449067-edfe6fd1-bb06-4f22-9586-58d467c93cbb.png)
+![Enderite Ingot Crafting Recipe](https://user-images.githubusercontent.com/107345776/233769875-3eabee65-1dc3-4cc1-a545-ec386756c6e3.png)
 
 Enderite Pickaxe:
 
