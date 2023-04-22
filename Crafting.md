@@ -1,5 +1,3 @@
-You can find the Enderite Ore in the End and can only destroy and pick up the ore, if you have a Netherite Pickaxe or higher.
-
 Enderite Scrap:
 
 ![Enderite Scrap Recipe](https://user-images.githubusercontent.com/107345776/230449022-1e399bfd-f4f9-431e-a763-a8636056e7e1.png)
