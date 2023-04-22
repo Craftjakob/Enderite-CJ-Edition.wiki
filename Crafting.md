@@ -1,11 +1,15 @@
-Enderite Scrap:
+Materials:
+![Raw Enderite from Raw Enderite Block Crafting recipe](https://user-images.githubusercontent.com/107345776/233772099-3a060f15-777e-4896-aa4d-dbb36197ca3a.png)
 
-![Enderite Scrap Recipe](https://user-images.githubusercontent.com/107345776/230449022-1e399bfd-f4f9-431e-a763-a8636056e7e1.png)
+
 
 Enderite Ingot:
 
-![Enderite Ingot Crafting Recipe](https://user-images.githubusercontent.com/107345776/233769875-3eabee65-1dc3-4cc1-a545-ec386756c6e3.png)
 
-Enderite Pickaxe:
+Smithing recipes:
+![Enderite Elytra Chestplate smithing](https://user-images.githubusercontent.com/107345776/233772058-c1b5f0b5-b43b-44bc-9564-85ec2de8fd23.png)
 
-![Enderite Pickaxe Smithing Recipe](https://user-images.githubusercontent.com/107345776/230449099-235fb31c-1ee4-4713-a5b2-ab0e9f8a564a.png)
+Blocks:
+![Enderite Block Crafting recipe](https://user-images.githubusercontent.com/107345776/233772081-9bac6fb9-e6f2-496f-8f15-a023aca413ad.png)
+![Raw Enderite Block Crafting recipe](https://user-images.githubusercontent.com/107345776/233772084-07080259-80cf-402f-8206-803df7b303e0.png)
+
