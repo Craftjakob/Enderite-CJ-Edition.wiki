@@ -1,6 +1,6 @@
 First, you need to go in the End.
 
-Next, you need to search for Enderite Ore in and on the flying islands.
+Next, you need to search for Enderite Ore in or on the flying islands.
 The Enderite Ore can only destroy by a Netherite Pickaxe or higher.
 ![Enderite Ore at the top of flying island](https://user-images.githubusercontent.com/107345776/233770590-20867106-9d75-463e-9bac-28c831bdd5ce.png)
 ![Enderite Ore in flying island](https://user-images.githubusercontent.com/107345776/233770605-a8ba133f-1984-4e21-a1d1-d6259e5d7871.png)
