@@ -4,8 +4,8 @@ Next, you need to search for Enderite Ore in or on the flying islands.
 The Enderite Ore can only destroy by a Netherite Pickaxe or higher.
 ![Curseforge Ore collection](https://user-images.githubusercontent.com/107345776/235302239-4999497c-6cea-49a5-a1ae-2253388271f3.png)
 
-Next, you need to find an Endercrystal Geode and collect an Endercrystal Shard.
-![Endercrystal Geode](https://user-images.githubusercontent.com/107345776/233770667-03acbc2d-5399-4e2d-8148-784ae584f410.png)
+Next, you need to find an Endercrystal Geode and collect an Endercrystal Shard. You can also find Endercrystal Shards in End City Treasures.
+![How to collect an Endercrystal Shard](https://user-images.githubusercontent.com/107345776/235302290-29c58b97-6f4a-493c-9ec1-6dea39517357.png)
 
 Then, you need two diamonds and two Ender Pearls.
 ![Find Diamonds](https://user-images.githubusercontent.com/107345776/233770935-126195ee-2907-492a-95a1-f89767758d57.png)
