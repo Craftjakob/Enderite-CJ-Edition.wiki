@@ -8,8 +8,7 @@ Next, you need to find an Endercrystal Geode and collect an Endercrystal Shard. 
 ![How to collect an Endercrystal Shard](https://user-images.githubusercontent.com/107345776/235302290-29c58b97-6f4a-493c-9ec1-6dea39517357.png)
 
 Then, you need two diamonds and two Ender Pearls.
-![Find Diamonds](https://user-images.githubusercontent.com/107345776/233770935-126195ee-2907-492a-95a1-f89767758d57.png)
-![Collect Ender Pearls](https://user-images.githubusercontent.com/107345776/233770937-335dd4e4-9a4d-44f5-b6cd-ad2d2b24684e.png)
+![Ender Pearl and Diamonds](https://user-images.githubusercontent.com/107345776/235302616-21be5dd5-84e3-46ef-9479-688c61f3978e.png)
 
 Next step, smelting. 
 ![How to collect an Enderite Scrap](https://user-images.githubusercontent.com/107345776/235302378-f357d339-08ea-44ec-b15f-e663b27c9a55.png)
