@@ -1,4 +1,5 @@
 **Armor:**
+https://discord.com/api/guilds/697355601545527298/widget.json
 * forge:armors/enderite_helmet
 * forge:armors/enderite_chestplate
 * forge:armors/enderite_elytra_chestplate
