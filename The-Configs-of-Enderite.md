@@ -1,4 +1,3 @@
-# The Configs of Enderite
 I try my best to let you configure everything. To give you the best feeling.
 
 ## Armor Configs:
