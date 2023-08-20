@@ -46,6 +46,29 @@ I try my best to let you configure everything. To give you the best feeling.
 - Configure the level of the speed effect, (1 means level 2, so 0 means level 1).
 
 ## Tool Configs:
+1. Enderite Sword Teleport
+- Disables or enables the Enderite Sword Teleport
+2. Enderite Sword Teleport Range
+- Configure the range of the sword teleport.
+3. Enderite Sword Teleport Cooldown
+- Configure the Cooldown of the sword (0 means no cooldown).
+4. Enderite Sword Need Charges For Teleport
+- If true, then you need to charge your sword with Ender Pearls to teleport.
+5. Enderite Sword Charges Limit
+- Configure the limit of the charges how many times you can charge your sword.
+6. Enderite Sword Levitation Effect
+- Turn on or off the Levitation effect.
+7. Enderite Sword Levitation Effect Time
+- Here you can configure the time of the levitation effect.
+8. Enderite Sword Attacker Health Boost Effect
+- Gives you health boost if you hit an entity. Enable or disable it.
+9. Enderite Sword Attacker Health Boost Effect Time
+- Set the time, how long you get the effect.
+10. Enderite Pickaxe End Stones Multiplier
+- Here you can configure the multiplier for how fast you can destroy End Stones
+11. Ender Pearl Staff Cooldown
+- Configure the cooldown
+
 1. Enderite Pickaxe End Stones Multiplier:
 - 1 is no multiplier, and the tooltip disappeared. (Default is 5)
 2. Enderite Sword Effect Time:
