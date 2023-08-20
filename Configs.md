@@ -31,7 +31,7 @@ I try my best to let you configure everything. To give you the best feeling.
 5. Enderite Full Set Bonus If Armor Durability Is Over The Defined Value
 - This works like this: 'totalDurability / totalMaxDurability > this config value' there you get a small number for example '0.4', if the number in the config is bigger than the equation, then the full set bonus is deactivated. For example, the config value is 0.3. And all armor durability of every piece of armor is 1.134, and then you divide it by the totalMaxDurability, the durability with no damages. Is 2.268 so 1.134/ 2.268 = 0.5, the number is higher than the number that is defined in the config, so the full set bonus is active.
 
-### Single Armor Type
+### Single Armor Type:
 1. Enderite Helmet Makes Endermans Friendly
 - You can turn it on or off, the tooltip also disappeared if it is on false, it makes Endermans Friendly
 2. Enderite Leggings Get No Levitation Effect If Press Shift
@@ -45,7 +45,7 @@ I try my best to let you configure everything. To give you the best feeling.
 6. Enderite Boots Speed Level
 - Configure the level of the speed effect, (1 means level 2, so 0 means level 1).
 
-## Tool Configs:
+### Tools:
 1. Enderite Sword Teleport
 - Disables or enables the Enderite Sword Teleport
 2. Enderite Sword Teleport Range
@@ -69,15 +69,16 @@ I try my best to let you configure everything. To give you the best feeling.
 11. Ender Pearl Staff Cooldown
 - Configure the cooldown
 
-1. Enderite Pickaxe End Stones Multiplier:
-- 1 is no multiplier, and the tooltip disappeared. (Default is 5)
-2. Enderite Sword Effect Time:
-- 0 is disabled and the tooltip disappeared. (Default is 0)
-3. Ender Pearl Staff Cooldown:
-- You can configure the Cooldown. It is in ticks. The cooldown of Enderpearl is 20. (Default is 40)
-
-## Enchantment Configs:
-1. Night Vision Enchantment Tradeable:
-- Should Villager trade it? (Default is false)
-2. Night Vision Enchantment Treasure Only:
-- Do you want it in the Enchanting Table? (Default is off)
+## Enchantments:
+1. Night Vision Enchantment Tradeable
+- Should Villager trade it? True is yes, false is no.
+2. Night Vision Enchantment Treasure Only
+- If false, then you can get it inside enchanting tables.
+3. No Gravity Enchantment Tradeable
+- Should Villager trade it? True is yes, false is no.
+4. No Gravity Enchantment Treasure Only
+- If false, then you can get it inside enchanting tables.
+5. Void Floating Enchantment Tradeable
+- Should Villager trade it? True is yes, false is no.
+6. Void Floating Enchantment Treasure Only
+- If false, then you can get it inside enchanting tables.
