@@ -1,14 +1,49 @@
 I try my best to let you configure everything. To give you the best feeling.
 
-## Armor Configs:
-1. Enderite Helmet Makes Endermans Friendly:
-- You can turn it on or off, the tooltip also disappeared if it is on false. (Default is true)
-2. Enderite Legging Get No Levitation Effect:
-- You can turn it on or off, the tooltip also disappeared if it is on false. (Default is true)
-3. Enderite Boots Effect:
-- You can turn it on or off, the tooltip also disappeared if it is on false. (Default is true)
-4. Enderite Boots Speed:
-- You can configure, which speed level do you want. 0 is speed level 1 (Default is 2, so it is speed level 3)
+# Client Configs:
+1. Enderite Item Tooltips
+- Turn the tooltips of all Enderite Tools on or off.
+2. Enderite Elytra Chestplate Use Cape Texture
+- That means, that the Elytra from the Enderite Elytra Chestplate use the texture from your cape (if you have one).
+3. Enderite Elytra Chestplate Use Custom Texture
+- If true, then it uses the custom texture from the mod and not the normal Elytra texture.
+4. Enderite Sword Charges Info
+- True means, that the sword has a tooltip, to understand how the charges works (the ability from the sword).
+
+# Common Configs:
+1. Enderite Items Have No Gravity
+- If true, then the Enderite Items have no gravity.
+2. True No Gravity
+- If true, then all items have no gravity. If false, then they have no gravity, but the movement is multiplied by 1 for x-coordinate, 0.8 for y-coordinate and z-coordinate, to reduces upward movement.
+3. Endercrystal Grow Speed
+- Need to be a number, higher is slower, lower is faster.
+
+## Armor:
+### Full Set Bonus
+1. Enderite Full Set Bonus
+- Enable or Disable the full set bonus. The tooltips also disappear if it's off.
+2. Enderite Full Set Bonus Is Endermite Peaceful
+- If true, then Endermites are passive with a full set of enderite.
+3. Enderite Full Set Bonus Slow Falling Effect
+- If true, then you can press shift, to get the slow falling effect.
+4. Enderite Full Set Bonus If Over Defined Value
+- Disables or enables the following one:
+5. Enderite Full Set Bonus If Armor Durability Is Over The Defined Value
+- This works like this: 'totalDurability / totalMaxDurability > this config value' there you get a small number for example '0.4', if the number in the config is bigger than the equation, then the full set bonus is deactivated. For example, the config value is 0.3. And all armor durability of every piece of armor is 1.134, and then you divide it by the totalMaxDurability, the durability with no damages. Is 2.268 so 1.134/ 2.268 = 0.5, the number is higher than the number that is defined in the config, so the full set bonus is active.
+
+### Single Armor Type
+1. Enderite Helmet Makes Endermans Friendly
+- You can turn it on or off, the tooltip also disappeared if it is on false, it makes Endermans Friendly
+2. Enderite Leggings Get No Levitation Effect If Press Shift
+- If you pressed shift, then you get the effect. If it's false the tooltips disappears, that's happening for all configs that are similar.
+3. Enderite Leggings Get No Levitation Effect Op Mode
+- Removes always the levitation effect.
+4. Enderite Boots Effect
+- When true, then you need to stand on End Stone, to get a speed effect.
+5. Enderite Boots Op Mode
+- When you are inside the End dimension, then you get the speed effect.
+6. Enderite Boots Speed Level
+- Configure the level of the speed effect, (1 means level 2, so 0 means level 1).
 
 ## Tool Configs:
 1. Enderite Pickaxe End Stones Multiplier:
